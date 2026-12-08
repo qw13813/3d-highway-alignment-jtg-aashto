@@ -1,0 +1,31 @@
+{
+  "corridor_id": "corridor_C_deep_canyon",
+  "wgs84_bbox": [
+    108.45459,
+    33.48223,
+    108.62526,
+    33.61775
+  ],
+  "grid_shape": [
+    489,
+    517
+  ],
+  "feature_counts": {
+    "water_features": 8,
+    "stream_features": 0,
+    "river_features": 8,
+    "built_features": 20,
+    "sensitive_features": 1,
+    "major_road_features": 17,
+    "railway_features": 0
+  },
+  "coverage_pct": {
+    "water_pct": 2.21,
+    "stream_pct": 0.0,
+    "river_pct": 2.21,
+    "built_pct": 0.11,
+    "sensitive_pct": 0.5,
+    "major_road_pct": 1.59,
+    "railway_pct": 0.0
+  }
+}

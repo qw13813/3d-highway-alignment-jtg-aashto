@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+data/dem/_raw_cache/
+*.part
+.env
+.DS_Store
+Thumbs.db
+READY_TO_SUBMIT/
+manuscript/
+figures/

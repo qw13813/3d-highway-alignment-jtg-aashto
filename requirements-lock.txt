@@ -1,0 +1,11 @@
+# Exact verified runtime dependency versions (Python 3.13.5)
+numpy==2.1.3
+scipy==1.15.3
+matplotlib==3.10.0
+rasterio==1.5.2
+shapely==2.2.0
+pyproj==3.8.0
+requests==2.34.2
+tifffile==2025.2.18
+imagecodecs==2026.11.11
+pytest==8.3.4

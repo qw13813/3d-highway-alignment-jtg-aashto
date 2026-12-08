@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, benchmark datasets, or standard matrices, please cite it using the metadata below."
+title: "Clause-Level Attribution of Geometric Design Standards on Three-Dimensional Mountainous Highway Alignment Cost, Structure Ratio, and Operational Safety: China JTG D20-2017 versus AASHTO Green Book"
+version: "1.0.0"
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/qw13813/3d-highway-alignment-jtg-aashto"
+authors:
+  - family-names: "Dong"
+    given-names: "Wenli"
+    orcid: "https://orcid.org/0009-0005-7741-7685"
+keywords:
+  - "highway alignment optimization"
+  - "geometric design standards"
+  - "JTG D20-2017"
+  - "AASHTO Green Book"
+  - "clause-level attribution"
+  - "bridge-tunnel ratio"
+  - "life-cycle cost analysis"

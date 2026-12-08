@@ -1,0 +1,335 @@
+{
+  "metadata": {
+    "design_speed_kmh": 80,
+    "design_speed_mph_equiv": 50,
+    "lanes": 4,
+    "e_max_pct": 8.0,
+    "terrain": "Mountainous / Rolling-to-Mountainous",
+    "source_doc": "docs/03_spec_comparison_jtg_vs_aashto_template.md",
+    "verified_by_author": true,
+    "frozen_date": "2026-12-06"
+  },
+  "profiles": {
+    "JTG_LIMIT": {
+      "label": "China JTG D20-2017 (Mountainous 80 km/h Limiting / Mandatory Baseline)",
+      "standard_family": "JTG D20-2017",
+      "G1": {
+        "lane_width_m": 3.75,
+        "right_paved_shoulder_m": 2.5,
+        "left_paved_shoulder_m": 0.5,
+        "earth_shoulder_m": 0.75,
+        "median_total_m": 3.0,
+        "subgrade_width_m": 24.5,
+        "bridge_deck_width_m": 23.0,
+        "tunnel_single_bore_net_width_m": 8.75,
+        "tunnel_single_bore_with_walkway_m": 10.25,
+        "tunnel_clearance_height_m": 5.0,
+        "fill_slope_ratio": 1.5,
+        "cut_slope_rock_ratio": 0.75,
+        "cut_slope_soil_ratio": 1.0,
+        "aashto_recoverable_foreslope_sensitivity": null,
+        "clause_ref": "JTG D20-2017 Sec. 6.1.3, 6.2.1, 6.3.1, 6.4.1-6.4.3, 6.6.2, 9.4.7; compact 24.5 m mountainous cross-section"
+      },
+      "G2": {
+        "e_max_pct": 8.0,
+        "e_max_radius_m": 250.0,
+        "f_max": 0.13,
+        "f_general": 0.055,
+        "normal_crown_pct": 2.0,
+        "superelevation_rotation_width_m": 7.5,
+        "superelevation_delta_pct": 0.571,
+        "lane_adjustment_bw": 1.0,
+        "enforce_superelevation_runoff": true,
+        "min_radius_m": 250.0,
+        "no_superelevation_radius_m": 2500.0,
+        "min_curve_length_m": 140.0,
+        "spiral_mandatory": true,
+        "min_spiral_length_m": 70.0,
+        "aashto_spiral_p_min_m": null,
+        "aashto_spiral_C_m_s3": null,
+        "small_deflection_rule": {
+          "threshold_deg": 7.0,
+          "formula_numerator": 0.0,
+          "min_length_m": 140.0,
+          "clamp_min_deg": 2.0
+        },
+        "clause_ref": "JTG D20-2017 Sec. 7.1.1, 7.3.2, 7.4.1, 7.4.3, 7.5.1, 7.5.4, 7.8.1, 7.8.2"
+      },
+      "G3": {
+        "min_same_dir_tangent_m": 480.0,
+        "min_reverse_dir_tangent_m": 160.0,
+        "broken_back_advisory_only": false,
+        "clause_ref": "JTG D20-2017 Sec. 7.2.2(1), 9.2.1(5) (6V=480 m, 2V=160 m)"
+      },
+      "G4": {
+        "max_grade_pct": 6.0,
+        "max_grade_general_pct": 5.0,
+        "min_grade_pct": 0.3,
+        "min_grade_length_m": 200.0,
+        "max_grade_length_table_m": {
+          "3.0": 1100.0,
+          "4.0": 900.0,
+          "5.0": 700.0,
+          "6.0": 500.0
+        },
+        "is_max_grade_length_hard_constraint": true,
+        "relief_grade_max_pct": 3.0,
+        "relief_grade_min_length_m": 200.0,
+        "jtg_table_8_3_5_downhill_limits": [
+          {"avg_grade_pct": 2.5, "max_length_km": 20.0, "max_delta_h_m": 500.0},
+          {"avg_grade_pct": 3.0, "max_length_km": 14.8, "max_delta_h_m": 450.0},
+          {"avg_grade_pct": 3.5, "max_length_km": 9.3, "max_delta_h_m": 330.0},
+          {"avg_grade_pct": 4.0, "max_length_km": 6.8, "max_delta_h_m": 270.0},
+          {"avg_grade_pct": 4.5, "max_length_km": 5.4, "max_delta_h_m": 240.0},
+          {"avg_grade_pct": 5.0, "max_length_km": 4.4, "max_delta_h_m": 220.0},
+          {"avg_grade_pct": 5.5, "max_length_km": 3.8, "max_delta_h_m": 210.0},
+          {"avg_grade_pct": 6.0, "max_length_km": 3.3, "max_delta_h_m": 200.0}
+        ],
+        "downhill_unconstrained_below_pct": 2.5,
+        "clause_ref": "JTG D20-2017 Sec. 8.2.1, 8.2.3, 8.3.1-8.3.5, Table 8.3.2, Table 8.3.5"
+      },
+      "G5": {
+        "reaction_time_s": 2.5,
+        "ssd_level_m": 110.0,
+        "ssd_truck_downhill_table_m": {
+          "0.0": 125.0,
+          "3.0": 130.0,
+          "4.0": 132.0,
+          "5.0": 136.0,
+          "6.0": 139.0
+        },
+        "ssd_decel_m_s2": null,
+        "ssd_wet_friction_f1": 0.31,
+        "eye_height_m": 1.2,
+        "object_height_m": 0.1,
+        "min_crest_K": 30.0,
+        "min_sag_K": 20.0,
+        "min_vertical_curve_length_m": 70.0,
+        "min_grade_change_for_lv_pct": 0.5,
+        "max_drainage_K": null,
+        "clause_ref": "JTG D20-2017 Sec. 7.9.1, 7.9.3, 7.9.4, 8.6.1, Table 8.6.1 (limiting values)"
+      },
+      "G6": {
+        "tunnel_max_grade_pct": 3.0,
+        "tunnel_max_grade_exception_pct": 4.0,
+        "tunnel_min_grade_pct": 0.3,
+        "tunnel_short_exempt_length_m": 100.0,
+        "tunnel_portal_consistency_m": 66.7,
+        "bridge_max_grade_pct": 4.0,
+        "bridge_grade_min_length_m": 30.0,
+        "bridge_approach_max_grade_pct": 5.0,
+        "coord_avoid_sharp_hcurve_on_crest_sag": true,
+        "clause_ref": "JTG D20-2017 Sec. 8.2.4, 8.2.5, 9.5.1, 9.5.2, 9.6.1, 9.6.2"
+      }
+    },
+    "JTG_GENERAL": {
+      "label": "China JTG D20-2017 (Mountainous 80 km/h General / Desirable Values)",
+      "standard_family": "JTG D20-2017",
+      "G1": {
+        "lane_width_m": 3.75,
+        "right_paved_shoulder_m": 3.0,
+        "left_paved_shoulder_m": 0.5,
+        "earth_shoulder_m": 0.75,
+        "median_total_m": 3.0,
+        "subgrade_width_m": 25.5,
+        "bridge_deck_width_m": 24.0,
+        "tunnel_single_bore_net_width_m": 8.75,
+        "tunnel_single_bore_with_walkway_m": 10.25,
+        "tunnel_clearance_height_m": 5.0,
+        "fill_slope_ratio": 1.5,
+        "cut_slope_rock_ratio": 0.75,
+        "cut_slope_soil_ratio": 1.0,
+        "aashto_recoverable_foreslope_sensitivity": null,
+        "clause_ref": "JTG D20-2017 Table 6.4.1 general 3.00 m right hard shoulder (25.5 m)"
+      },
+      "G2": {
+        "e_max_pct": 8.0,
+        "e_max_radius_m": 250.0,
+        "f_max": 0.13,
+        "f_general": 0.055,
+        "normal_crown_pct": 2.0,
+        "superelevation_rotation_width_m": 7.5,
+        "superelevation_delta_pct": 0.571,
+        "lane_adjustment_bw": 1.0,
+        "enforce_superelevation_runoff": true,
+        "min_radius_m": 400.0,
+        "no_superelevation_radius_m": 2500.0,
+        "min_curve_length_m": 400.0,
+        "spiral_mandatory": true,
+        "min_spiral_length_m": 70.0,
+        "aashto_spiral_p_min_m": null,
+        "aashto_spiral_C_m_s3": null,
+        "small_deflection_rule": {
+          "threshold_deg": 7.0,
+          "formula_numerator": 1000.0,
+          "min_length_m": 400.0,
+          "clamp_min_deg": 2.0
+        },
+        "clause_ref": "JTG D20-2017 Table 7.3.2 & Table 7.8.1 general values"
+      },
+      "G3": {
+        "min_same_dir_tangent_m": 480.0,
+        "min_reverse_dir_tangent_m": 160.0,
+        "broken_back_advisory_only": false,
+        "clause_ref": "JTG D20-2017 Sec. 7.2.2(1)"
+      },
+      "G4": {
+        "max_grade_pct": 5.0,
+        "max_grade_general_pct": 5.0,
+        "min_grade_pct": 0.3,
+        "min_grade_length_m": 200.0,
+        "max_grade_length_table_m": {
+          "3.0": 1100.0,
+          "4.0": 900.0,
+          "5.0": 700.0,
+          "6.0": 500.0
+        },
+        "is_max_grade_length_hard_constraint": true,
+        "relief_grade_max_pct": 3.0,
+        "relief_grade_min_length_m": 200.0,
+        "jtg_table_8_3_5_downhill_limits": [
+          {"avg_grade_pct": 2.5, "max_length_km": 20.0, "max_delta_h_m": 500.0},
+          {"avg_grade_pct": 3.0, "max_length_km": 14.8, "max_delta_h_m": 450.0},
+          {"avg_grade_pct": 3.5, "max_length_km": 9.3, "max_delta_h_m": 330.0},
+          {"avg_grade_pct": 4.0, "max_length_km": 6.8, "max_delta_h_m": 270.0},
+          {"avg_grade_pct": 4.5, "max_length_km": 5.4, "max_delta_h_m": 240.0},
+          {"avg_grade_pct": 5.0, "max_length_km": 4.4, "max_delta_h_m": 220.0},
+          {"avg_grade_pct": 5.5, "max_length_km": 3.8, "max_delta_h_m": 210.0},
+          {"avg_grade_pct": 6.0, "max_length_km": 3.3, "max_delta_h_m": 200.0}
+        ],
+        "downhill_unconstrained_below_pct": 2.5,
+        "clause_ref": "JTG D20-2017 Table 8.2.1 general 5% max grade & Table 8.3.2/8.3.5"
+      },
+      "G5": {
+        "reaction_time_s": 2.5,
+        "ssd_level_m": 110.0,
+        "ssd_truck_downhill_table_m": {
+          "0.0": 125.0,
+          "3.0": 130.0,
+          "4.0": 132.0,
+          "5.0": 136.0,
+          "6.0": 139.0
+        },
+        "ssd_decel_m_s2": null,
+        "ssd_wet_friction_f1": 0.31,
+        "eye_height_m": 1.2,
+        "object_height_m": 0.1,
+        "min_crest_K": 45.0,
+        "min_sag_K": 30.0,
+        "min_vertical_curve_length_m": 170.0,
+        "min_grade_change_for_lv_pct": 0.5,
+        "max_drainage_K": null,
+        "clause_ref": "JTG D20-2017 Table 8.6.1 general values (crest K=45, sag K=30, Lv_min=170 m)"
+      },
+      "G6": {
+        "tunnel_max_grade_pct": 3.0,
+        "tunnel_max_grade_exception_pct": 4.0,
+        "tunnel_min_grade_pct": 0.3,
+        "tunnel_short_exempt_length_m": 100.0,
+        "tunnel_portal_consistency_m": 66.7,
+        "bridge_max_grade_pct": 4.0,
+        "bridge_grade_min_length_m": 30.0,
+        "bridge_approach_max_grade_pct": 5.0,
+        "coord_avoid_sharp_hcurve_on_crest_sag": true,
+        "clause_ref": "JTG D20-2017 Sec. 8.2.4, 8.2.5, 9.5, 9.6"
+      }
+    },
+    "AASHTO_MIN": {
+      "label": "US AASHTO Green Book (2018, 7th Ed.) Metric 80 km/h Minimum Baseline",
+      "standard_family": "AASHTO Green Book 2018",
+      "G1": {
+        "lane_width_m": 3.6,
+        "right_paved_shoulder_m": 3.0,
+        "left_paved_shoulder_m": 1.2,
+        "earth_shoulder_m": 0.0,
+        "median_total_m": 3.0,
+        "subgrade_width_m": 23.4,
+        "bridge_deck_width_m": 23.4,
+        "tunnel_single_bore_net_width_m": 10.5,
+        "tunnel_single_bore_with_walkway_m": 10.5,
+        "tunnel_clearance_height_m": 4.9,
+        "fill_slope_ratio": 1.5,
+        "cut_slope_rock_ratio": 1.0,
+        "cut_slope_soil_ratio": 2.0,
+        "aashto_recoverable_foreslope_sensitivity": 3.0,
+        "clause_ref": "AASHTO 2018 Sec. 4.3, 4.4.2, 4.8.4, 4.11, 4.16.4, 8.2.4, 8.3.2; constrained 23.4 m"
+      },
+      "G2": {
+        "e_max_pct": 8.0,
+        "e_max_radius_m": 229.0,
+        "f_max": 0.14,
+        "f_general": null,
+        "normal_crown_pct": 2.0,
+        "superelevation_rotation_width_m": 7.2,
+        "superelevation_delta_pct": 0.50,
+        "lane_adjustment_bw": 0.75,
+        "enforce_superelevation_runoff": true,
+        "min_radius_m": 229.0,
+        "no_superelevation_radius_m": 2440.0,
+        "min_curve_length_m": 240.0,
+        "spiral_mandatory": false,
+        "min_spiral_length_m": 44.0,
+        "aashto_spiral_p_min_m": 0.2,
+        "aashto_spiral_C_m_s3": 1.2,
+        "small_deflection_rule": {
+          "base_deg": 5.0,
+          "base_length_m": 150.0,
+          "increment_per_deg_m": 30.0,
+          "min_length_m": 240.0
+        },
+        "clause_ref": "AASHTO 2018 Sec. 3.3.3-3.3.13, Table 3-7, Table 3-10, Eq. 3-26~3-28"
+      },
+      "G3": {
+        "min_same_dir_tangent_m": null,
+        "min_reverse_dir_tangent_m": null,
+        "broken_back_advisory_only": true,
+        "clause_ref": "AASHTO 2018 Sec. 3.3.8.2 & 3.3.13 (no rigid 6V/2V limit; runoff/tangent runout governs)"
+      },
+      "G4": {
+        "max_grade_pct": 6.0,
+        "max_grade_general_pct": 5.0,
+        "min_grade_pct": 0.3,
+        "min_grade_length_m": null,
+        "max_grade_length_table_m": {
+          "3.0": 500.0,
+          "4.0": 350.0,
+          "5.0": 270.0,
+          "6.0": 225.0
+        },
+        "is_max_grade_length_hard_constraint": false,
+        "relief_grade_max_pct": null,
+        "relief_grade_min_length_m": null,
+        "jtg_table_8_3_5_downhill_limits": [],
+        "downhill_unconstrained_below_pct": null,
+        "clause_ref": "AASHTO 2018 Sec. 8.2.7 Table 8-1 (Mountainous 6%), Sec. 3.4.2-3.4.5 (advisory critical length)"
+      },
+      "G5": {
+        "reaction_time_s": 2.5,
+        "ssd_level_m": 130.0,
+        "ssd_truck_downhill_table_m": null,
+        "ssd_decel_m_s2": 3.4,
+        "ssd_wet_friction_f1": null,
+        "eye_height_m": 1.08,
+        "object_height_m": 0.6,
+        "min_crest_K": 26.0,
+        "min_sag_K": 30.0,
+        "min_vertical_curve_length_m": 48.0,
+        "min_grade_change_for_lv_pct": 0.5,
+        "max_drainage_K": 51.0,
+        "clause_ref": "AASHTO 2018 Sec. 3.2.2, 3.2.6, 3.4.6, Table 3-1, Table 3-2, Table 3-35, Table 3-37"
+      },
+      "G6": {
+        "tunnel_max_grade_pct": 6.0,
+        "tunnel_max_grade_exception_pct": 6.0,
+        "tunnel_min_grade_pct": 0.3,
+        "tunnel_short_exempt_length_m": null,
+        "tunnel_portal_consistency_m": 0.0,
+        "bridge_max_grade_pct": 6.0,
+        "bridge_grade_min_length_m": 60.0,
+        "bridge_approach_max_grade_pct": 6.0,
+        "coord_avoid_sharp_hcurve_on_crest_sag": true,
+        "clause_ref": "AASHTO 2018 Sec. 4.16.1-4.16.5, Sec. 8.2.8, Sec. 10.8.4-10.8.5, Sec. 3.5"
+      }
+    }
+  }
+}

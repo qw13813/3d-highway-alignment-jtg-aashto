@@ -1,0 +1,66 @@
+{
+  "C1": {
+    "corridor_idx": 1,
+    "n_seeds": 10,
+    "medians_musd": {
+      "aashto_min": 200.918,
+      "fixed_alignment_plus_g1": 185.185,
+      "reoptimized_plus_g1": 175.585
+    },
+    "difference_of_medians_musd": {
+      "direct_fixed_alignment": -15.733,
+      "indirect_reoptimization": -9.6,
+      "total_plus_g1": -25.333
+    },
+    "paired_median_direct_musd": -16.406,
+    "direct_component_median_deltas_musd": {
+      "total": -16.406,
+      "earthwork": -8.894,
+      "haul": 2.423,
+      "slope_protection": -4.082,
+      "bridge": -1.495,
+      "tunnel": -0.39,
+      "pavement": -1.203,
+      "row_env": -2.887
+    },
+    "structure_length_km": {
+      "aashto_median": 5.5,
+      "reopt_g1_median": 4.26,
+      "median_diff_km": -1.24,
+      "mean_diff_km": -1.138,
+      "paired_median_diff_km": -0.97
+    }
+  },
+  "C2": {
+    "corridor_idx": 2,
+    "n_seeds": 10,
+    "medians_musd": {
+      "aashto_min": 329.288,
+      "fixed_alignment_plus_g1": 312.36,
+      "reoptimized_plus_g1": 301.35
+    },
+    "difference_of_medians_musd": {
+      "direct_fixed_alignment": -16.928,
+      "indirect_reoptimization": -11.01,
+      "total_plus_g1": -27.938
+    },
+    "paired_median_direct_musd": -16.929,
+    "direct_component_median_deltas_musd": {
+      "total": -16.929,
+      "earthwork": -4.749,
+      "haul": -2.715,
+      "slope_protection": -2.223,
+      "bridge": -0.931,
+      "tunnel": -4.874,
+      "pavement": -0.611,
+      "row_env": -1.33
+    },
+    "structure_length_km": {
+      "aashto_median": 12.01,
+      "reopt_g1_median": 11.29,
+      "median_diff_km": -0.72,
+      "mean_diff_km": -0.794,
+      "paired_median_diff_km": -0.71
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "corridor_id": "corridor_B_rugged_mountain",
+  "wgs84_bbox": [
+    -105.73635,
+    39.66252,
+    -105.54408,
+    39.78737
+  ],
+  "grid_shape": [
+    458,
+    546
+  ],
+  "feature_counts": {
+    "water_features": 115,
+    "stream_features": 78,
+    "river_features": 37,
+    "built_features": 1596,
+    "sensitive_features": 7,
+    "major_road_features": 126,
+    "railway_features": 44
+  },
+  "coverage_pct": {
+    "water_pct": 2.34,
+    "stream_pct": 1.14,
+    "river_pct": 1.19,
+    "built_pct": 1.93,
+    "sensitive_pct": 39.76,
+    "major_road_pct": 1.94,
+    "railway_pct": 0.17
+  }
+}

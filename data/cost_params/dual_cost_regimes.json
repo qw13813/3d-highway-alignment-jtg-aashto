@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "currency": "USD",
+    "exchange_rate_note": "Normalized comparative cost-structure design (Plan B): REGIME_CN_BASE represents China mountainous expressway unit costs converted at ~7.20 RMB/USD (1.0x baseline); REGIME_INTL_HIGH_STRUCT keeps identical earthwork/pavement/ROW scale (1.0x) while scaling bridge costs by 1.3x and tunnel costs by 1.8x to test robustness under higher international structural cost ratios without exchange-rate or urban distortion.",
+    "sensitivity_pct": 30,
+    "author_verified": true,
+    "verified_date": "2026-12-06"
+  },
+  "structure_triggers": {
+    "high_fill_slope_protection_threshold_m": 16.0,
+    "bridge_fill_threshold_m": 20.0,
+    "bridge_fill_sensitivity_range_m": [16.0, 24.0],
+    "min_bridge_length_m": 60.0,
+    "high_cut_slope_protection_threshold_m": 20.0,
+    "tunnel_cut_threshold_m": 30.0,
+    "tunnel_cut_sensitivity_range_m": [25.0, 35.0],
+    "min_tunnel_length_m": 120.0,
+    "tunnel_gap_merge_max_m": 160.0,
+    "free_haul_distance_m": 100.0,
+    "river_flood_clearance_m": 6.0,
+    "bridge_girder_depth_m": 2.5,
+    "bridge_high_pier_threshold_m": 60.0,
+    "bridge_high_pier_extra_slope_mult": 2.2,
+    "tunnel_overburden_ref_m": 300.0,
+    "tunnel_overburden_slope_per_m": 0.0002,
+    "river_abutment_setback_m": 30.0,
+    "steep_sideslope_retaining_km_limit": 0.80,
+    "overburden_soil_flat_m": 4.5,
+    "overburden_soil_steep_m": 1.5,
+    "soil_shrinkage_factor": 0.90,
+    "rock_swell_factor": 1.15
+  },
+  "regimes": {
+    "REGIME_CN_BASE": {
+      "label": "China Mountainous Expressway Baseline (1.0x Reference Structure, Normalized USD)",
+      "earth_cut_usd_per_m3": 4.2,
+      "rock_cut_usd_per_m3": 11.1,
+      "fill_compaction_usd_per_m3": 4.9,
+      "haul_incremental_usd_per_m3_km": 1.1,
+      "spoil_or_borrow_usd_per_m3": 5.5,
+      "slope_protection_usd_per_m2": 32.0,
+      "retaining_wall_usd_per_m2_face": 280.0,
+      "bridge_base_usd_per_m": 13500.0,
+      "bridge_pier_height_ref_m": 20.0,
+      "bridge_pier_slope_usd_per_m_per_m": 380.0,
+      "tunnel_twin_bore_base_usd_per_m": 19500.0,
+      "tunnel_length_multipliers": {
+        "le_1000m": 1.0,
+        "1000_to_3000m": 1.15,
+        "gt_3000m": 1.35,
+        "gt_4000m": 1.50
+      },
+      "tunnel_portal_fixed_usd_each": 350000.0,
+      "culvert_fixed_usd_each": 80000.0,
+      "road_crossing_overpass_usd_each": 250000.0,
+      "rail_crossing_overpass_usd_each": 600000.0,
+      "pavement_usd_per_m2": 65.0,
+      "row_usd_per_m2": {
+        "bare_grass": 12.0,
+        "forest": 18.0,
+        "cropland": 25.0,
+        "protected_area": 22.0,
+        "urban_built": 120.0,
+        "water_river": 40.0
+      },
+      "sources": [
+        "China mountainous expressway empirical unit ranges: earth cut 15-45 RMB/m3 (~2.1-6.3 USD/m3), rock cut 45-120 RMB/m3 (~6.3-16.7 USD/m3), fill 20-50 RMB/m3 (~2.8-6.9 USD/m3)",
+        "China concrete/composite bridge deck unit cost ~3,500-9,500 RMB/m2 -> baseline 13,500 USD/m",
+        "China twin-bore mountainous expressway tunnel baseline ~140M RMB/km (~19,500 USD/m twin-bore; Tunnel/Bridge = 1.44x)"
+      ]
+    },
+    "REGIME_INTL_HIGH_STRUCT": {
+      "label": "International High-Structure Cost Weight (Earthwork 1.0x, Bridge 1.3x, Tunnel 1.8x)",
+      "earth_cut_usd_per_m3": 4.2,
+      "rock_cut_usd_per_m3": 11.1,
+      "fill_compaction_usd_per_m3": 4.9,
+      "haul_incremental_usd_per_m3_km": 1.1,
+      "spoil_or_borrow_usd_per_m3": 5.5,
+      "slope_protection_usd_per_m2": 32.0,
+      "retaining_wall_usd_per_m2_face": 364.0,
+      "bridge_base_usd_per_m": 17550.0,
+      "bridge_pier_height_ref_m": 20.0,
+      "bridge_pier_slope_usd_per_m_per_m": 494.0,
+      "tunnel_twin_bore_base_usd_per_m": 35100.0,
+      "tunnel_length_multipliers": {
+        "le_1000m": 1.0,
+        "1000_to_3000m": 1.2,
+        "gt_3000m": 1.45,
+        "gt_4000m": 1.60
+      },
+      "tunnel_portal_fixed_usd_each": 630000.0,
+      "culvert_fixed_usd_each": 104000.0,
+      "road_crossing_overpass_usd_each": 325000.0,
+      "rail_crossing_overpass_usd_each": 780000.0,
+      "pavement_usd_per_m2": 65.0,
+      "row_usd_per_m2": {
+        "bare_grass": 12.0,
+        "forest": 18.0,
+        "cropland": 25.0,
+        "protected_area": 22.0,
+        "urban_built": 120.0,
+        "water_river": 40.0
+      },
+      "sources": [
+        "Normalized structural-cost sensitivity regime (Plan B): preserves 1.0x earthwork/pavement/ROW scale while elevating Bridge by 1.3x (17,550 USD/m) and Tunnel by 1.8x (35,100 USD/m; Tunnel/Bridge = 2.00x) to reflect higher international/western structural labor & tunneling premiums without urban-US distortion."
+      ]
+    }
+  },
+  "lcc_params": {
+    "analysis_years": 30,
+    "discount_rate": 0.04,
+    "aadt_default": 20000.0,
+    "truck_share": 0.22,
+    "om_usd_per_km_yr_base": {
+      "subgrade": 18000.0,
+      "bridge": 55000.0,
+      "tunnel": 320000.0
+    },
+    "user_cost_base": {
+      "vot_car_usd_per_hr": 8.0,
+      "vot_truck_usd_per_hr": 24.0,
+      "voc_car_usd_per_km": 0.22,
+      "voc_truck_usd_per_km": 0.65,
+      "grade_voc_car_slope": 0.03,
+      "grade_voc_truck_slope": 0.07
+    },
+    "note": "Unified base user-cost valuation across structural cost regimes so REGIME_INTL_HIGH_STRUCT isolates structural CAPEX+O&M ratio sensitivity (bridge 1.3x, tunnel 1.8x) without conflating Western VOT/VOC."
+  }
+}

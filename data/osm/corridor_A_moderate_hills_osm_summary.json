@@ -1,0 +1,31 @@
+{
+  "corridor_id": "corridor_A_moderate_hills",
+  "wgs84_bbox": [
+    -78.69513,
+    37.75005,
+    -78.51499,
+    37.89005
+  ],
+  "grid_shape": [
+    505,
+    516
+  ],
+  "feature_counts": {
+    "water_features": 42,
+    "stream_features": 18,
+    "river_features": 24,
+    "built_features": 2645,
+    "sensitive_features": 1,
+    "major_road_features": 5,
+    "railway_features": 3
+  },
+  "coverage_pct": {
+    "water_pct": 1.8,
+    "stream_pct": 0.32,
+    "river_pct": 1.49,
+    "built_pct": 3.91,
+    "sensitive_pct": 0.02,
+    "major_road_pct": 0.88,
+    "railway_pct": 0.33
+  }
+}

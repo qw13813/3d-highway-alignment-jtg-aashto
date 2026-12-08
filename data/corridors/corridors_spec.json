@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "dem_source": "Copernicus DEM GLO-30 (30 m, Planetary Computer / AWS Open Data)",
+    "vector_overlay_source": "OpenStreetMap (Overpass API 4-band raster masks)",
+    "target_straight_od_km": [
+      10.0,
+      15.0
+    ],
+    "policy": "100% open public geographic data; zero proprietary or confidential project alignments",
+    "status": "verified_dem_downloaded"
+  },
+  "corridors": [
+    {
+      "id": "corridor_A_moderate_hills",
+      "name": "Corridor A — Moderate Hills / Foothills (Virginia Piedmont Foothills, USA)",
+      "ruggedness_tier": "Moderate Hills",
+      "utm_epsg": "EPSG:32617",
+      "approx_center_lat_lon": [
+        37.82,
+        -78.605
+      ],
+      "bbox_lon_lat": [
+        -78.7,
+        37.75,
+        -78.51,
+        37.89
+      ],
+      "origin_lat_lon": [
+        37.78,
+        -78.66
+      ],
+      "destination_lat_lon": [
+        37.86,
+        -78.55
+      ],
+      "copernicus_tile_hint": "Copernicus_DSM_COG_10_N37_00_W079_00_DEM",
+      "expected_relief_tier_m": "150-350",
+      "measured_dem_stats": {
+        "od_utm_origin_m": [
+          706072.4,
+          4183984.8
+        ],
+        "od_utm_dest_m": [
+          715528.1,
+          4193111.0
+        ],
+        "od_straight_dist_km": 13.14,
+        "origin_elev_m": 157.4,
+        "dest_elev_m": 161.1,
+        "od_elev_diff_m": 3.7,
+        "od_avg_chord_grade_pct": 0.03,
+        "min_elev_m": 77.0,
+        "max_elev_m": 568.8,
+        "relief_m": 491.8,
+        "mean_slope_deg": 6.46,
+        "p90_slope_deg": 12.99,
+        "max_slope_deg": 42.23,
+        "mean_tri_m": 9.35,
+        "p90_tri_m": 17.48,
+        "grid_shape": [
+          505,
+          516
+        ],
+        "resolution_m": [
+          30.0,
+          30.0
+        ],
+        "nodata_count": 0
+      },
+      "local_dem_tif": "data/dem/corridor_A_moderate_hills_utm.tif",
+      "local_osm_tif": "data/osm/corridor_A_moderate_hills_constraints_utm.tif",
+      "osm_feature_counts": {
+        "water_features": 42,
+        "stream_features": 18,
+        "river_features": 24,
+        "built_features": 2645,
+        "sensitive_features": 1,
+        "major_road_features": 5,
+        "railway_features": 3
+      },
+      "osm_coverage_pct": {
+        "water_pct": 1.8,
+        "stream_pct": 0.32,
+        "river_pct": 1.49,
+        "built_pct": 3.91,
+        "sensitive_pct": 0.02,
+        "major_road_pct": 0.88,
+        "railway_pct": 0.33
+      }
+    },
+    {
+      "id": "corridor_B_rugged_mountain",
+      "name": "Corridor B — Rugged Mountainous Terrain (Colorado Front Range, USA)",
+      "ruggedness_tier": "Rugged Mountainous (Primary Attribution Corridor)",
+      "utm_epsg": "EPSG:32613",
+      "approx_center_lat_lon": [
+        39.725,
+        -105.64
+      ],
+      "bbox_lon_lat": [
+        -105.74,
+        39.66,
+        -105.54,
+        39.79
+      ],
+      "origin_lat_lon": [
+        39.69,
+        -105.7
+      ],
+      "destination_lat_lon": [
+        39.76,
+        -105.58
+      ],
+      "copernicus_tile_hint": "Copernicus_DSM_COG_10_N39_00_W106_00_DEM",
+      "expected_relief_tier_m": "600-1400",
+      "measured_dem_stats": {
+        "od_utm_origin_m": [
+          439978.6,
+          4393585.3
+        ],
+        "od_utm_dest_m": [
+          450318.3,
+          4401281.0
+        ],
+        "od_straight_dist_km": 12.89,
+        "origin_elev_m": 2895.1,
+        "dest_elev_m": 2490.4,
+        "od_elev_diff_m": 404.7,
+        "od_avg_chord_grade_pct": 3.14,
+        "min_elev_m": 2329.7,
+        "max_elev_m": 3773.8,
+        "relief_m": 1444.1,
+        "mean_slope_deg": 21.06,
+        "p90_slope_deg": 32.62,
+        "max_slope_deg": 54.89,
+        "mean_tri_m": 29.66,
+        "p90_tri_m": 47.05,
+        "grid_shape": [
+          458,
+          546
+        ],
+        "resolution_m": [
+          30.0,
+          30.0
+        ],
+        "nodata_count": 0
+      },
+      "local_dem_tif": "data/dem/corridor_B_rugged_mountain_utm.tif",
+      "local_osm_tif": "data/osm/corridor_B_rugged_mountain_constraints_utm.tif",
+      "osm_feature_counts": {
+        "water_features": 115,
+        "stream_features": 78,
+        "river_features": 37,
+        "built_features": 1596,
+        "sensitive_features": 7,
+        "major_road_features": 126,
+        "railway_features": 44
+      },
+      "osm_coverage_pct": {
+        "water_pct": 2.34,
+        "stream_pct": 1.14,
+        "river_pct": 1.19,
+        "built_pct": 1.93,
+        "sensitive_pct": 39.76,
+        "major_road_pct": 1.94,
+        "railway_pct": 0.17
+      }
+    },
+    {
+      "id": "corridor_C_deep_canyon",
+      "name": "Corridor C — Deep Canyon / Extreme Mountainous (Southern Qinling Public Mountains, Shaanxi, China)",
+      "ruggedness_tier": "Deep Canyon / Extreme Mountainous",
+      "utm_epsg": "EPSG:32649",
+      "approx_center_lat_lon": [
+        33.55,
+        108.54
+      ],
+      "bbox_lon_lat": [
+        108.45,
+        33.48,
+        108.63,
+        33.62
+      ],
+      "origin_lat_lon": [
+        33.51,
+        108.49
+      ],
+      "destination_lat_lon": [
+        33.59,
+        108.59
+      ],
+      "copernicus_tile_hint": "Copernicus_DSM_COG_10_N33_00_E108_00_DEM",
+      "expected_relief_tier_m": ">1400",
+      "measured_dem_stats": {
+        "od_utm_origin_m": [
+          266855.2,
+          3710648.4
+        ],
+        "od_utm_dest_m": [
+          276352.4,
+          3719300.7
+        ],
+        "od_straight_dist_km": 12.85,
+        "origin_elev_m": 2019.8,
+        "dest_elev_m": 1593.1,
+        "od_elev_diff_m": 426.8,
+        "od_avg_chord_grade_pct": 3.32,
+        "min_elev_m": 948.3,
+        "max_elev_m": 2503.1,
+        "relief_m": 1554.8,
+        "mean_slope_deg": 28.66,
+        "p90_slope_deg": 38.93,
+        "max_slope_deg": 67.22,
+        "mean_tri_m": 43.53,
+        "p90_tri_m": 59.06,
+        "grid_shape": [
+          489,
+          517
+        ],
+        "resolution_m": [
+          30.0,
+          30.0
+        ],
+        "nodata_count": 0
+      },
+      "local_dem_tif": "data/dem/corridor_C_deep_canyon_utm.tif",
+      "local_osm_tif": "data/osm/corridor_C_deep_canyon_constraints_utm.tif",
+      "osm_feature_counts": {
+        "water_features": 8,
+        "stream_features": 0,
+        "river_features": 8,
+        "built_features": 20,
+        "sensitive_features": 1,
+        "major_road_features": 17,
+        "railway_features": 0
+      },
+      "osm_coverage_pct": {
+        "water_pct": 2.21,
+        "stream_pct": 0.0,
+        "river_pct": 2.21,
+        "built_pct": 0.11,
+        "sensitive_pct": 0.5,
+        "major_road_pct": 1.59,
+        "railway_pct": 0.0
+      }
+    }
+  ]
+}
